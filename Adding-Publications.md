@@ -1,5 +1,3 @@
-# Adding publications
-
 To add more or adjust publications, simply run the nodejs app in this project. 
 
 ## Download and Install App
